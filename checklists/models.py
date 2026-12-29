@@ -29,7 +29,7 @@ class FotoRespostaPergunta(models.Model):
         on_delete=models.CASCADE,
         related_name="fotos",
     )
-    imagem = models.ImageField(upload_to=f"auditorias_{resposta.id}")
+    imagem = models.ImageField(upload_to="auditorias")
     criada_em = models.DateTimeField(auto_now_add=True)
     """
     Em um formulário com <input type="file" name="fotos" multiple>:
